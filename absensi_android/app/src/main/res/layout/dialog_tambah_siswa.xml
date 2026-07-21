@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="NIS *" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etNis" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Contoh: 20240001"
+        android:inputType="number" android:background="#F8FAFC"
+        android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Nama Lengkap *" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etNama" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Contoh: Ahmad Fauzi"
+        android:inputType="textPersonName" android:background="#F8FAFC"
+        android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Kelas (1-6) *" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etKelas" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Contoh: 3"
+        android:inputType="number" android:background="#F8FAFC"
+        android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Pilih Wali Murid (Opsional)" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <AutoCompleteTextView android:id="@+id/etEmailWali" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Ketik nama atau email wali"
+        android:background="#F8FAFC" android:padding="10dp"
+        android:completionThreshold="1"/>
+</LinearLayout>

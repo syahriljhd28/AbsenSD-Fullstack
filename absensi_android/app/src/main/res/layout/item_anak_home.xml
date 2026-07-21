@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFF5F5">
+
+        <!-- Header kartu anak (Nama, Kelas, Tombol) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#0F172A">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvNamaAnak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:ellipsize="end" />
+
+                    <TextView
+                        android:id="@+id/tvKelasAnak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#94A3B8"
+                        android:textSize="12sp"
+                        android:layout_marginTop="2dp" />
+                </LinearLayout>
+
+                <!-- Tombol Aksi Row -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="end">
+
+                    <Button
+                        android:id="@+id/btnAjukanIzin"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:text="Ajukan Izin / Sakit"
+                        android:textSize="9sp"
+                        android:backgroundTint="#D97706"
+                        android:textColor="#FFFFFF"
+                        android:textAllCaps="false"
+                        android:paddingHorizontal="8dp"
+                        android:minHeight="0dp"
+                        android:minWidth="0dp"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:id="@+id/btnLihatDetail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:text="Riwayat Lengkap"
+                        android:textSize="9sp"
+                        android:backgroundTint="#334155"
+                        android:textColor="#FFFFFF"
+                        android:textAllCaps="false"
+                        android:paddingHorizontal="8dp"
+                        android:minHeight="0dp"
+                        android:minWidth="0dp"
+                        android:layout_marginBottom="4dp" />
+
+                    <Button
+                        android:id="@+id/btnCetakKartu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:text="Cetak Kartu QR"
+                        android:textSize="9sp"
+                        android:backgroundTint="#800000"
+                        android:textColor="#FFFFFF"
+                        android:textAllCaps="false"
+                        android:paddingHorizontal="8dp"
+                        android:minHeight="0dp"
+                        android:minWidth="0dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Status hari ini -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STATUS HARI INI"
+                android:textColor="#64748B"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/tvStatusHariIni"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Belum Absen"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="8dp"
+                    android:background="@drawable/bg_status_badge" />
+
+                <TextView
+                    android:id="@+id/tvJamMasuk"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#64748B"
+                    android:textSize="12sp"
+                    android:layout_marginStart="12dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Ringkasan bulan ini -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RINGKASAN BULAN INI"
+                android:textColor="#64748B"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Hadir -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_summary_card" android:paddingVertical="8dp" android:layout_marginEnd="4dp">
+                    <TextView android:id="@+id/tvHadir" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textSize="18sp" android:textStyle="bold" android:textColor="#16A34A" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Hadir" android:textSize="8sp" android:textColor="#64748B" />
+                </LinearLayout>
+
+                <!-- Terlambat -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_summary_card" android:paddingVertical="8dp" android:layout_marginEnd="4dp">
+                    <TextView android:id="@+id/tvTerlambat" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textSize="18sp" android:textStyle="bold" android:textColor="#D97706" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="Terlambat" android:textSize="8sp" android:textColor="#64748B" android:gravity="center"
+                        android:maxLines="1" android:ellipsize="none" />
+                </LinearLayout>
+
+                <!-- Izin -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_summary_card" android:paddingVertical="8dp" android:layout_marginEnd="4dp">
+                    <TextView android:id="@+id/tvIzin" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textSize="18sp" android:textStyle="bold" android:textColor="#800000" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Izin" android:textSize="8sp" android:textColor="#64748B" />
+                </LinearLayout>
+
+                <!-- Sakit -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_summary_card" android:paddingVertical="8dp" android:layout_marginEnd="4dp">
+                    <TextView android:id="@+id/tvSakit" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textSize="18sp" android:textStyle="bold" android:textColor="#DC2626" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Sakit" android:textSize="8sp" android:textColor="#64748B" />
+                </LinearLayout>
+
+                <!-- Alpa -->
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center"
+                    android:background="@drawable/bg_summary_card" android:paddingVertical="8dp">
+                    <TextView android:id="@+id/tvAlpa" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0"
+                        android:textSize="18sp" android:textStyle="bold" android:textColor="#6B7280" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Alpa" android:textSize="8sp" android:textColor="#64748B" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

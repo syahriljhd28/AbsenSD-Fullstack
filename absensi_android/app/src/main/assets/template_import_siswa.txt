@@ -1,0 +1,20 @@
+FORMAT FILE EXCEL UNTUK IMPORT SISWA
+=====================================
+Buat file Excel (.xlsx) dengan kolom:
+
+Kolom A: NIS (Nomor Induk Siswa)
+Kolom B: Nama Lengkap
+Kolom C: Kelas (angka 1-6)
+
+Contoh isi:
+| NIS      | Nama           | Kelas |
+|----------|----------------|-------|
+| 20240001 | Ahmad Fauzi    | 3     |
+| 20240002 | Siti Rahayu    | 4     |
+| 20240003 | Budi Santoso   | 1     |
+
+CATATAN:
+- Baris pertama adalah HEADER (akan dilewati)
+- NIS harus unik, tidak boleh sama dengan yang sudah ada
+- Kelas hanya boleh angka 1 sampai 6
+- Tidak ada batasan jumlah baris

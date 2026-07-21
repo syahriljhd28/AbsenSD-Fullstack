@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Nama Guru *" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etNamaGuru" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Contoh: Budi Santoso"
+        android:inputType="textPersonName" android:background="#F8FAFC"
+        android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Email *" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etEmailGuru" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Contoh: budi@sekolah.com"
+        android:inputType="textEmailAddress" android:background="#F8FAFC"
+        android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="NIP (Opsional)" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etNipGuru" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Nomor Induk Pegawai"
+        android:inputType="number" android:background="#F8FAFC"
+        android:padding="10dp" android:layout_marginBottom="12dp"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Password *" android:textSize="13sp" android:textColor="#64748B"
+        android:layout_marginBottom="4dp"/>
+    <EditText android:id="@+id/etPasswordGuru" android:layout_width="match_parent"
+        android:layout_height="48dp" android:hint="Minimal 8 karakter"
+        android:inputType="textPassword" android:background="#F8FAFC"
+        android:padding="10dp"/>
+</LinearLayout>

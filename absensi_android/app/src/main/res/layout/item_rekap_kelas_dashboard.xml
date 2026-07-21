@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="10dp">
+
+    <TextView
+        android:id="@+id/tvKelas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:text="Kelas 1"
+        android:textSize="13sp"
+        android:textColor="#0F172A" />
+
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="0"
+        android:textSize="13sp"
+        android:textColor="#0F172A"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvHadirIzin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="0"
+        android:textSize="13sp"
+        android:textColor="#0F172A"
+        android:gravity="center" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:orientation="horizontal"
+        android:gravity="center_vertical|end">
+
+        <ProgressBar
+            android:id="@+id/pbPersen"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="50dp"
+            android:layout_height="6dp"
+            android:progress="0"
+            android:layout_marginEnd="8dp"
+            android:progressDrawable="@drawable/custom_progress_bar" />
+
+        <TextView
+            android:id="@+id/tvPersen"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+    </LinearLayout>
+
+</LinearLayout>
